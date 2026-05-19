@@ -1,0 +1,60 @@
+{
+    "Last Recorded on": "2024-02-21 14:40:03.914750",
+    "Info": {
+        "response": {
+            "total_count": 5,
+            "games": [
+                {
+                    "appid": 4000,
+                    "name": "Garry's Mod",
+                    "playtime_2weeks": 42,
+                    "playtime_forever": 81508,
+                    "img_icon_url": "4a6f25cfa2426445d0d9d6e233408de4d371ce8b",
+                    "playtime_windows_forever": 71097,
+                    "playtime_mac_forever": 0,
+                    "playtime_linux_forever": 0
+                },
+                {
+                    "appid": 389730,
+                    "name": "TEKKEN 7",
+                    "playtime_2weeks": 35,
+                    "playtime_forever": 974,
+                    "img_icon_url": "fe025a6f9a666b3839fe0a2591542dc98844643f",
+                    "playtime_windows_forever": 974,
+                    "playtime_mac_forever": 0,
+                    "playtime_linux_forever": 0
+                },
+                {
+                    "appid": 236850,
+                    "name": "Europa Universalis IV",
+                    "playtime_2weeks": 1,
+                    "playtime_forever": 13289,
+                    "img_icon_url": "2553e828486183a4f5d5eb33036a95f07c698ded",
+                    "playtime_windows_forever": 13237,
+                    "playtime_mac_forever": 0,
+                    "playtime_linux_forever": 0
+                },
+                {
+                    "appid": 9050,
+                    "name": "DOOM 3",
+                    "playtime_2weeks": 1,
+                    "playtime_forever": 3343,
+                    "img_icon_url": "a80e3028754c85e62fcc130d3b76ddf8892699e0",
+                    "playtime_windows_forever": 2637,
+                    "playtime_mac_forever": 0,
+                    "playtime_linux_forever": 0
+                },
+                {
+                    "appid": 220,
+                    "name": "Half-Life 2",
+                    "playtime_2weeks": 1,
+                    "playtime_forever": 5312,
+                    "img_icon_url": "fcfb366051782b8ebf2aa297f3b746395858cb62",
+                    "playtime_windows_forever": 1883,
+                    "playtime_mac_forever": 0,
+                    "playtime_linux_forever": 0
+                }
+            ]
+        }
+    }
+}

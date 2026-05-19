@@ -1,0 +1,36 @@
+
+
+file_path = r"C:\\Program Files (x86)\Steam\logs\compat_log.txt"
+
+# I think reading these text on file is a  O(n)
+data = []
+
+dates = []  # List to store dates
+app_ids = []  # List to store AppIDs
+
+try:
+    with open(file_path, 'r') as file:
+        for line in file:
+            # Extracting the date and time
+            date_start = line.find('[') + 1  # Find the starting index of the date
+            date_end = line.find(']')  # Find the ending index of the date
+            date = line[date_start:date_end]  # Slice the string to get the date
+            dates.append(date)
+            
+            # Extracting the AppID
+            app_id_start = line.find('appID ')
+            if app_id_start != -1:  # Ensure 'appID ' is found
+                app_id_start += len('appID ')  # Adjust to start after 'appID '
+                app_id_end = line.find(' session', app_id_start)
+                if app_id_end != -1:  # Ensure ' session' is found
+                    app_id = line[app_id_start:app_id_end]  # Correct slicing for AppID
+                    app_ids.append(app_id)
+
+except FileNotFoundError:
+    print("File not found.")
+except Exception as e:
+    print(f"An error occurred: {e}")
+
+# Now dates and app_ids contain the respective data
+print("Dates:", dates)
+print("AppIDs:", app_ids)
